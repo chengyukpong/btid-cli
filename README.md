@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in the BTID monorepo: [chengyukpong/btid](https://github.com/chengyukpong/btid), under `apps/btid-cli`. This repository is archived and kept for its history.
+
 # btid-cli
 
 The same tracker, from a terminal.
